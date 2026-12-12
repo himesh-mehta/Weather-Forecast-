@@ -1,0 +1,544 @@
+{
+ "Mumbai": {
+  "fetched_at": "2026-12-12T15:00:30.299783+00:00",
+  "metar": {
+   "icao": "VABB",
+   "name": "Mumbai/Shivaji Intl",
+   "distance_km": 3.3,
+   "elevation_m": 14,
+   "observed_at": "2026-12-12T14:30:00.000Z",
+   "temp_c": 28,
+   "dew_point_c": 21,
+   "wind_dir_deg": 360,
+   "wind_variable": false,
+   "wind_kph": 14.8,
+   "gust_kph": null,
+   "visibility_km": 2.2,
+   "visibility_plus": false,
+   "qnh_hpa": 1012,
+   "weather": "haze",
+   "clouds": [
+    "no significant cloud"
+   ],
+   "flight_category": "IFR",
+   "raw": "METAR VABB 121430Z 36008KT 2200 HZ NSC 28/21 Q1012 NOSIG"
+  },
+  "metar_error": null,
+  "air_quality": {
+   "time": "2026-12-12T19:30",
+   "us_aqi": 147,
+   "european_aqi": 49,
+   "pm2_5": 31.3,
+   "pm10": 45.2,
+   "no2": 27.1,
+   "o3": 72.0,
+   "so2": 22.6,
+   "co": 551.0,
+   "units": "µg/m³",
+   "peak_24h_us_aqi": 147,
+   "peak_24h_at": "2026-12-12T19:00",
+   "source": "Open-Meteo Air Quality (CAMS global model)"
+  },
+  "air_quality_error": null,
+  "nowcast": null,
+  "nowcast_error": "ConnectTimeout: "
+ },
+ "Ratnagiri": {
+  "fetched_at": "2026-12-12T15:00:57.051710+00:00",
+  "metar": null,
+  "metar_error": null,
+  "air_quality": {
+   "time": "2026-12-12T20:30",
+   "us_aqi": 210,
+   "european_aqi": 117,
+   "pm2_5": 51.9,
+   "pm10": 60.8,
+   "no2": 3.1,
+   "o3": 197.0,
+   "so2": 12.9,
+   "co": 220.0,
+   "units": "µg/m³",
+   "peak_24h_us_aqi": 210,
+   "peak_24h_at": "2026-12-12T20:00",
+   "source": "Open-Meteo Air Quality (CAMS global model)"
+  },
+  "air_quality_error": null,
+  "nowcast": {
+   "elevation_m": 74.0,
+   "window": {
+    "from": "2026-12-12T20:00",
+    "to": "2026-12-12T21:45"
+   },
+   "verdict": "dry",
+   "models_total": 5,
+   "models_wet": 0,
+   "agreement_pct": 100,
+   "earliest_start": null,
+   "max_total_mm": 0.0,
+   "models": [
+    {
+     "model": "Open-Meteo Best Match",
+     "wet": false,
+     "total_mm": 0.0,
+     "starts_at": null,
+     "max_probability_pct": 0
+    },
+    {
+     "model": "ECMWF",
+     "wet": false,
+     "total_mm": 0.0,
+     "starts_at": null,
+     "max_probability_pct": 0
+    },
+    {
+     "model": "GFS (NOAA)",
+     "wet": false,
+     "total_mm": 0.0,
+     "starts_at": null,
+     "max_probability_pct": 0
+    },
+    {
+     "model": "ICON (DWD)",
+     "wet": false,
+     "total_mm": 0.0,
+     "starts_at": null,
+     "max_probability_pct": 0
+    },
+    {
+     "model": "JMA",
+     "wet": false,
+     "total_mm": 0.0,
+     "starts_at": null,
+     "max_probability_pct": null
+    }
+   ]
+  },
+  "nowcast_error": null
+ },
+ "Pune": {
+  "fetched_at": "2026-12-12T15:00:57.367551+00:00",
+  "metar": null,
+  "metar_error": null,
+  "air_quality": {
+   "time": "2026-12-12T20:30",
+   "us_aqi": 190,
+   "european_aqi": 68,
+   "pm2_5": 66.1,
+   "pm10": 67.8,
+   "no2": 32.1,
+   "o3": 133.0,
+   "so2": 32.3,
+   "co": 592.0,
+   "units": "µg/m³",
+   "peak_24h_us_aqi": 190,
+   "peak_24h_at": "2026-12-12T20:00",
+   "source": "Open-Meteo Air Quality (CAMS global model)"
+  },
+  "air_quality_error": null,
+  "nowcast": {
+   "elevation_m": 561.0,
+   "window": {
+    "from": "2026-12-12T20:00",
+    "to": "2026-12-12T21:45"
+   },
+   "verdict": "dry",
+   "models_total": 5,
+   "models_wet": 0,
+   "agreement_pct": 100,
+   "earliest_start": null,
+   "max_total_mm": 0.0,
+   "models": [
+    {
+     "model": "Open-Meteo Best Match",
+     "wet": false,
+     "total_mm": 0.0,
+     "starts_at": null,
+     "max_probability_pct": 0
+    },
+    {
+     "model": "ECMWF",
+     "wet": false,
+     "total_mm": 0.0,
+     "starts_at": null,
+     "max_probability_pct": 0
+    },
+    {
+     "model": "GFS (NOAA)",
+     "wet": false,
+     "total_mm": 0.0,
+     "starts_at": null,
+     "max_probability_pct": 0
+    },
+    {
+     "model": "ICON (DWD)",
+     "wet": false,
+     "total_mm": 0.0,
+     "starts_at": null,
+     "max_probability_pct": 0
+    },
+    {
+     "model": "JMA",
+     "wet": false,
+     "total_mm": 0.0,
+     "starts_at": null,
+     "max_probability_pct": null
+    }
+   ]
+  },
+  "nowcast_error": null
+ },
+ "Kolhapur": {
+  "fetched_at": "2026-12-12T15:00:57.683390+00:00",
+  "metar": null,
+  "metar_error": null,
+  "air_quality": {
+   "time": "2026-12-12T20:30",
+   "us_aqi": 153,
+   "european_aqi": 64,
+   "pm2_5": 57.7,
+   "pm10": 58.9,
+   "no2": 52.7,
+   "o3": 74.0,
+   "so2": 15.8,
+   "co": 421.0,
+   "units": "µg/m³",
+   "peak_24h_us_aqi": 153,
+   "peak_24h_at": "2026-12-12T20:00",
+   "source": "Open-Meteo Air Quality (CAMS global model)"
+  },
+  "air_quality_error": null,
+  "nowcast": {
+   "elevation_m": 562.0,
+   "window": {
+    "from": "2026-12-12T20:00",
+    "to": "2026-12-12T21:45"
+   },
+   "verdict": "dry",
+   "models_total": 5,
+   "models_wet": 0,
+   "agreement_pct": 100,
+   "earliest_start": null,
+   "max_total_mm": 0.0,
+   "models": [
+    {
+     "model": "Open-Meteo Best Match",
+     "wet": false,
+     "total_mm": 0.0,
+     "starts_at": null,
+     "max_probability_pct": 0
+    },
+    {
+     "model": "ECMWF",
+     "wet": false,
+     "total_mm": 0.0,
+     "starts_at": null,
+     "max_probability_pct": 0
+    },
+    {
+     "model": "GFS (NOAA)",
+     "wet": false,
+     "total_mm": 0.0,
+     "starts_at": null,
+     "max_probability_pct": 0
+    },
+    {
+     "model": "ICON (DWD)",
+     "wet": false,
+     "total_mm": 0.0,
+     "starts_at": null,
+     "max_probability_pct": 0
+    },
+    {
+     "model": "JMA",
+     "wet": false,
+     "total_mm": 0.0,
+     "starts_at": null,
+     "max_probability_pct": null
+    }
+   ]
+  },
+  "nowcast_error": null
+ },
+ "Nashik": {
+  "fetched_at": "2026-12-12T15:00:57.999033+00:00",
+  "metar": {
+   "icao": "VAOZ",
+   "name": "Ozar Arpt",
+   "distance_km": 18.7,
+   "elevation_m": 598,
+   "observed_at": "2026-12-12T14:30:00.000Z",
+   "temp_c": 22,
+   "dew_point_c": 16,
+   "wind_dir_deg": 310,
+   "wind_variable": false,
+   "wind_kph": 11.1,
+   "gust_kph": null,
+   "visibility_km": 6.0,
+   "visibility_plus": false,
+   "qnh_hpa": 1016,
+   "weather": null,
+   "clouds": [
+    "no significant cloud"
+   ],
+   "flight_category": "MVFR",
+   "raw": "METAR VAOZ 121430Z 31006KT 6000 NSC 22/16 Q1016 NOSIG",
+   "elevation_diff_m": -14
+  },
+  "metar_error": null,
+  "air_quality": {
+   "time": "2026-12-12T20:30",
+   "us_aqi": 111,
+   "european_aqi": 44,
+   "pm2_5": 21.7,
+   "pm10": 29.6,
+   "no2": 10.6,
+   "o3": 95.0,
+   "so2": 13.6,
+   "co": 235.0,
+   "units": "µg/m³",
+   "peak_24h_us_aqi": 111,
+   "peak_24h_at": "2026-12-12T20:00",
+   "source": "Open-Meteo Air Quality (CAMS global model)"
+  },
+  "air_quality_error": null,
+  "nowcast": {
+   "elevation_m": 584.0,
+   "window": {
+    "from": "2026-12-12T20:00",
+    "to": "2026-12-12T21:45"
+   },
+   "verdict": "dry",
+   "models_total": 5,
+   "models_wet": 0,
+   "agreement_pct": 100,
+   "earliest_start": null,
+   "max_total_mm": 0.0,
+   "models": [
+    {
+     "model": "Open-Meteo Best Match",
+     "wet": false,
+     "total_mm": 0.0,
+     "starts_at": null,
+     "max_probability_pct": 0
+    },
+    {
+     "model": "ECMWF",
+     "wet": false,
+     "total_mm": 0.0,
+     "starts_at": null,
+     "max_probability_pct": 0
+    },
+    {
+     "model": "GFS (NOAA)",
+     "wet": false,
+     "total_mm": 0.0,
+     "starts_at": null,
+     "max_probability_pct": 0
+    },
+    {
+     "model": "ICON (DWD)",
+     "wet": false,
+     "total_mm": 0.0,
+     "starts_at": null,
+     "max_probability_pct": 0
+    },
+    {
+     "model": "JMA",
+     "wet": false,
+     "total_mm": 0.0,
+     "starts_at": null,
+     "max_probability_pct": null
+    }
+   ]
+  },
+  "nowcast_error": null
+ },
+ "Chhatrapati Sambhajinagar": {
+  "fetched_at": "2026-12-12T15:00:58.314443+00:00",
+  "metar": {
+   "icao": "VAAU",
+   "name": "Aurangabad Arpt",
+   "distance_km": 5.9,
+   "elevation_m": 578,
+   "observed_at": "2026-12-12T14:30:00.000Z",
+   "temp_c": 25,
+   "dew_point_c": 15,
+   "wind_dir_deg": 0,
+   "wind_variable": false,
+   "wind_kph": 0.0,
+   "gust_kph": null,
+   "visibility_km": 3.0,
+   "visibility_plus": false,
+   "qnh_hpa": 1014,
+   "weather": "haze",
+   "clouds": [
+    "no significant cloud"
+   ],
+   "flight_category": "IFR",
+   "raw": "METAR VAAU 121430Z 00000KT 3000 HZ NSC 25/15 Q1014 NOSIG",
+   "elevation_diff_m": 15
+  },
+  "metar_error": null,
+  "air_quality": {
+   "time": "2026-12-12T20:30",
+   "us_aqi": 144,
+   "european_aqi": 54,
+   "pm2_5": 40.3,
+   "pm10": 44.7,
+   "no2": 11.2,
+   "o3": 105.0,
+   "so2": 10.7,
+   "co": 553.0,
+   "units": "µg/m³",
+   "peak_24h_us_aqi": 144,
+   "peak_24h_at": "2026-12-12T20:00",
+   "source": "Open-Meteo Air Quality (CAMS global model)"
+  },
+  "air_quality_error": null,
+  "nowcast": {
+   "elevation_m": 593.0,
+   "window": {
+    "from": "2026-12-12T20:00",
+    "to": "2026-12-12T21:45"
+   },
+   "verdict": "dry",
+   "models_total": 5,
+   "models_wet": 0,
+   "agreement_pct": 100,
+   "earliest_start": null,
+   "max_total_mm": 0.0,
+   "models": [
+    {
+     "model": "Open-Meteo Best Match",
+     "wet": false,
+     "total_mm": 0.0,
+     "starts_at": null,
+     "max_probability_pct": 0
+    },
+    {
+     "model": "ECMWF",
+     "wet": false,
+     "total_mm": 0.0,
+     "starts_at": null,
+     "max_probability_pct": 0
+    },
+    {
+     "model": "GFS (NOAA)",
+     "wet": false,
+     "total_mm": 0.0,
+     "starts_at": null,
+     "max_probability_pct": 0
+    },
+    {
+     "model": "ICON (DWD)",
+     "wet": false,
+     "total_mm": 0.0,
+     "starts_at": null,
+     "max_probability_pct": 0
+    },
+    {
+     "model": "JMA",
+     "wet": false,
+     "total_mm": 0.0,
+     "starts_at": null,
+     "max_probability_pct": null
+    }
+   ]
+  },
+  "nowcast_error": null
+ },
+ "Nagpur": {
+  "fetched_at": "2026-12-12T15:00:58.630855+00:00",
+  "metar": {
+   "icao": "VANP",
+   "name": "Nagpur/Ambedkar Intl",
+   "distance_km": 7.2,
+   "elevation_m": 309,
+   "observed_at": "2026-12-12T14:30:00.000Z",
+   "temp_c": 24,
+   "dew_point_c": 16,
+   "wind_dir_deg": null,
+   "wind_variable": true,
+   "wind_kph": 1.9,
+   "gust_kph": null,
+   "visibility_km": 3.5,
+   "visibility_plus": false,
+   "qnh_hpa": 1013,
+   "weather": "haze",
+   "clouds": [
+    "no significant cloud"
+   ],
+   "flight_category": "IFR",
+   "raw": "METAR VANP 121430Z VRB01KT 3500 HZ NSC 24/16 Q1013 NOSIG",
+   "elevation_diff_m": 2
+  },
+  "metar_error": null,
+  "air_quality": {
+   "time": "2026-12-12T20:30",
+   "us_aqi": 157,
+   "european_aqi": 66,
+   "pm2_5": 61.0,
+   "pm10": 63.1,
+   "no2": 19.2,
+   "o3": 88.0,
+   "so2": 19.5,
+   "co": 422.0,
+   "units": "µg/m³",
+   "peak_24h_us_aqi": 157,
+   "peak_24h_at": "2026-12-12T21:00",
+   "source": "Open-Meteo Air Quality (CAMS global model)"
+  },
+  "air_quality_error": null,
+  "nowcast": {
+   "elevation_m": 311.0,
+   "window": {
+    "from": "2026-12-12T20:00",
+    "to": "2026-12-12T21:45"
+   },
+   "verdict": "dry",
+   "models_total": 5,
+   "models_wet": 0,
+   "agreement_pct": 100,
+   "earliest_start": null,
+   "max_total_mm": 0.0,
+   "models": [
+    {
+     "model": "Open-Meteo Best Match",
+     "wet": false,
+     "total_mm": 0.0,
+     "starts_at": null,
+     "max_probability_pct": 0
+    },
+    {
+     "model": "ECMWF",
+     "wet": false,
+     "total_mm": 0.0,
+     "starts_at": null,
+     "max_probability_pct": 0
+    },
+    {
+     "model": "GFS (NOAA)",
+     "wet": false,
+     "total_mm": 0.0,
+     "starts_at": null,
+     "max_probability_pct": 0
+    },
+    {
+     "model": "ICON (DWD)",
+     "wet": false,
+     "total_mm": 0.0,
+     "starts_at": null,
+     "max_probability_pct": 0
+    },
+    {
+     "model": "JMA",
+     "wet": false,
+     "total_mm": 0.0,
+     "starts_at": null,
+     "max_probability_pct": null
+    }
+   ]
+  },
+  "nowcast_error": null
+ }
+}
